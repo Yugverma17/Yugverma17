@@ -36,4 +36,4 @@ Python, SQL, C++, C, PyTorch, Docker, Kubernetes, AWS, Git, Tableau
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/yug-verma-1930a928a/)
+[LinkedIn](https://www.linkedin.com/in/yug-verma-1930a928a/) | [Email](mailto:yugverma64@gmail.com)
