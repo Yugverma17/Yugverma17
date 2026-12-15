@@ -1,6 +1,6 @@
 # Hi, I'm Yug
 
-Final-year B.Tech student in Chemical Engineering (minor in Computer Science and Engineering) at **IIT Gandhinagar**, joining **Atlas Copco as a Data Scientist**.
+Final-year B.Tech student in Chemical Engineering (minor in Computer Science and Engineering) at **IIT Gandhinagar**.
 
 I work on applied machine learning and data science: computer vision, forecasting, causal inference and geometric deep learning. I like projects where the result has to be checked against something real, so each one below ships with its own checks: tests, baselines or robustness analysis.
 
